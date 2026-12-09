@@ -135,6 +135,39 @@ Photo: gallery-6.jpg
 
 
 #####################################################################
+#  GALLERY PAGE  (gallery.html)
+#  Photos go in the img/gallery folder.
+#  Vertical and horizontal photos both work. They get cropped
+#  to squares in the gallery and show in full when clicked.
+#  Add a caption after a | if you want one:
+#     Photo: photo-01.jpg | Stock pitch finals, Nov 2026
+#  Add or remove Photo: lines to change how many photos show.
+#####################################################################
+
+=== GALLERY ===
+Photo: photo-01.jpg
+Photo: photo-02.jpg
+Photo: photo-03.jpg
+Photo: photo-04.jpg
+Photo: photo-05.jpg
+Photo: photo-06.jpg
+Photo: photo-07.jpg
+Photo: photo-08.jpg
+Photo: photo-09.jpg
+Photo: photo-10.jpg
+Photo: photo-11.jpg
+Photo: photo-12.jpg
+Photo: photo-13.jpg
+Photo: photo-14.jpg
+Photo: photo-15.jpg
+Photo: photo-16.jpg
+Photo: photo-17.jpg
+Photo: photo-18.jpg
+Photo: photo-19.jpg
+Photo: photo-20.jpg
+
+
+#####################################################################
 #  TEAM
 #  One person per line:   Name | Role
 #  Their headshot goes in img/team, named like the name in
