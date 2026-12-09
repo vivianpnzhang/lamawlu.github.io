@@ -1,0 +1,221 @@
+#####################################################################
+#  LAMA WEBSITE CONTENT
+#
+#  This file holds all the words and photos on the website.
+#  Change the words after each colon (:) and the website updates.
+#
+#  RULES
+#  - Lines starting with # are notes. The website ignores them.
+#  - Each section starts with a line like  === EVENT ===
+#  - To ADD something (an event, a person, a photo), copy a whole
+#    block and paste it below, then change the words.
+#  - To REMOVE something, delete its whole block.
+#  - Photos go in the img folder. Headshots go in img/team.
+#    Write just the file name here, like  stock-pitch.jpg
+#  - Lines that can repeat (like Info:, Story:, Photo:) can be
+#    added as many times as you want.
+#####################################################################
+
+
+=== SITE ===
+Hero label: Get involved
+Hero title: Laurier Asset Management Association
+Hero text: Keep up with our events, competitions and speaker nights, and be the first to get notified when registration opens.
+Background photo: lazaridis.jpg
+Team photo: team-group.jpg
+Team photo label: LAMA 2026
+Team photo caption: One team. One floor.
+Email: laurierassetmanagement@gmail.com
+Instagram: lama.wlu
+LinkedIn: https://www.linkedin.com/company/lama-wlu/
+Linktree: https://linktr.ee/LaurierAssetManagement
+Membership link: https://campus.hellorubric.com/?s=13854
+Address: Lazaridis Hall, Wilfrid Laurier University, 64 University Ave W, Waterloo, ON
+
+
+=== STATEMENT ===
+Title: Building Future Leaders In Finance
+Big text: The Laurier Asset Management Association (LAMA) is a student-run finance and investing club at Wilfrid Laurier University in Waterloo, Ontario. Our goal is to equip students with the knowledge, skills, and experiences they need to be successful in a variety of finance-related careers.
+Small text: Through interactive workshops, stock pitch competitions, portfolio challenges, and guest speaker events with industry professionals, we provide members with hands-on learning to develop and conquer their financial interests. We aim to foster a collaborative community of motivated students with a shared passion for investing, financial analysis, and career development. Join us to learn, compete, and grow alongside like-minded peers as you prepare for a future in finance.
+
+
+#####################################################################
+#  WHAT WE DO  (the big stacking cards)
+#####################################################################
+
+=== WHAT WE DO INTRO ===
+Text: We provide immersive opportunities to explore asset management through several key events:
+
+=== WHAT WE DO ===
+Title: Education
+Text: Investing, real estate and portfolio building resources, plus speaker events with people from the industry.
+Photo: education.jpg
+
+=== WHAT WE DO ===
+Title: Workshops
+Text: Hands-on sessions in financial modelling, valuation and portfolio strategy.
+Photo: workshops.jpg
+
+=== WHAT WE DO ===
+Title: Competitions
+Text: Stock pitch and portfolio building competitions where you research, build and defend your case.
+Photo: competitions.jpg
+
+=== WHAT WE DO ===
+Title: Mentorship & Networking
+Text: Connect with industry professionals and alumni who have been where you are.
+Photo: mentorship.jpg
+
+
+#####################################################################
+#  EVENTS
+#  Date must be written like 2027-01-25 (year-month-day).
+#  The website uses it to sort events and label them
+#  "Upcoming" or "Past event" by itself.
+#
+#  Tags:    little labels, separated by |
+#  Info:    a paragraph inside "Details" (add as many as you want)
+#  Detail:  a bold label | its text   (add as many as you want)
+#  Button:  button words | link
+#  Every line except Title and Date is optional.
+#####################################################################
+
+=== EVENTS INTRO ===
+Text: Upcoming events, competitions and ways to join LAMA
+
+=== EVENT ===
+Title: High School Stock Pitch Competition
+Date: 2026-11-28
+Tags: Sat, Nov 28, 2026 | Lazaridis Hall | LAMA x ROI
+Photo: stock-pitch.jpg
+Summary: Think you can spot a great investment? Team up with friends, research a real public company, and pitch it to a panel of judges at Laurier, with a university analyst coaching you every step of the way. No finance experience needed!
+Info: Saturday, November 28, 2026 | Lazaridis Hall, Wilfrid Laurier University | Hosted by LAMA x ROI
+Detail: Who | High school students in teams of 2-4, or sign up solo as a free agent and we'll place you on a team.
+Detail: Mentorship | Every team gets a 1:1 LAMA analyst mentor, plus our beginner's guide to building a stock pitch.
+Detail: How it works | Sign up by Nov 21, build your pitch with your analyst Nov 22-27, then compete on Nov 28. The top 6 teams advance to the finals, judged by the Vice Dean of the Lazaridis School.
+Detail: Competition day | 9:00 AM - 3:30 PM. Check in at LH3094 by 9:00 AM in business formal attire. Snacks are provided; bring a lunch or money to buy food on campus.
+Info: Registration closes Saturday, November 21. Questions? Email laurierassetmanagement@gmail.com or message us on Instagram @lama.wlu.
+Button: Sign-up form | https://docs.google.com/forms/d/e/1FAIpQLSeDHUhy1qoXMA-nidtcte4I4r5qXFAFxJatTC4vCcFQuWq1qg/viewform
+
+=== EVENT ===
+Title: LAMA Analyst Pitch Presentation Night
+Date: 2026-12-06
+Tags: Sun, Dec 6, 2026 | 3:30 PM - 6:00 PM | Lazaridis Hall
+Photo: pitch-night.jpg
+Summary: Our end-of-term stock pitch night, where LAMA's analysts present the research, valuation and investment recommendation they've built over the semester.
+Info: Sunday, December 6, 2026 | 3:30 PM - 6:00 PM | Lazaridis Hall, 64 University Ave W, Waterloo
+Info: Open to LAMA members and any Laurier students who want to see how a stock pitch comes together, and what being an analyst in LAMA looks like.
+Info: Registration opens soon. Stay tuned!
+
+# ---- Copy this empty one to add a new event (remove the # at the start of each line) ----
+# === EVENT ===
+# Title:
+# Date: 2027-01-30
+# Tags:
+# Photo:
+# Summary:
+# Info:
+# Detail: Where |
+# Button: Register | https://
+
+
+#####################################################################
+#  PHOTO WALL  (the scrolling photo columns)
+#  Add or remove Photo: lines.
+#####################################################################
+
+=== PHOTO WALL ===
+Photo: gallery-1.jpg
+Photo: gallery-2.jpg
+Photo: gallery-3.jpg
+Photo: gallery-4.jpg
+Photo: gallery-5.jpg
+Photo: gallery-6.jpg
+
+
+#####################################################################
+#  TEAM
+#  One person per line:   Name | Role
+#  Their headshot goes in img/team, named like the name in
+#  lowercase with dashes:   Vivian Zhang  ->  vivian-zhang.jpg
+#  To use a different file name:   Name | Role | photo.jpg
+#  To add a new team, copy a whole block and change the name
+#  after TEAM:
+#####################################################################
+
+=== TEAM: Co-Founders ===
+Andrew Mangiardi | Co-Founder
+Andrew Harris | Co-Founder
+Christian Markakis | Co-Founder
+
+=== TEAM: Events Team ===
+Annie Tran | Vice President of Events
+Nicholas Diab | Vice President of Events
+Kaleb Wong | Director of Events
+Tyler Chadwick | Director of Events
+
+=== TEAM: Corporate Relations Team ===
+Jackson Sorger | Vice President of Corporate Relations
+Leo Carli | Vice President of Corporate Relations
+Jacob Bigirimana | Vice President of Corporate Relations
+Matteo Volpini | Director of Corporate Relations
+Emad Al Kurdi | Director of Corporate Relations
+
+=== TEAM: Internal Relations Team ===
+Ece Erkan | Vice President of Internal Relations
+Sebastian Shelton | Vice President of Internal Relations
+Cale Boeda | Director of Internal Relations
+
+=== TEAM: Marketing Team ===
+Sadie Ragno | Vice President of Marketing
+Xavier McCarrey | Vice President of Marketing
+Corey Smith | Director of Marketing
+Bryson Hogan | Director of Marketing
+
+=== TEAM: VP of Finance ===
+Sydney Bowers | Vice President of Finance
+
+=== TEAM: Education & Research Team ===
+Shayne Duke | Vice President of Education & Research
+Arshia Banijamaat | Vice President of Education & Research
+Madis Hanh | Vice President of Education & Research
+Ethan Armstrong | Vice President of Education & Research
+
+=== TEAM: First Year Representatives ===
+Hunter Weis | First Year Representative
+Vivian Zhang | First Year Representative
+Joon Kim | First Year Representative
+Max Lock | First Year Representative
+
+=== TEAM: Analyst Class ===
+Yashvardan Bhargava | Senior Analyst
+Marcus Reichardt | Senior Analyst
+Marko Malidzanovic | Senior Analyst
+Graydon Houle | Senior Analyst
+Krish Shah | Senior Analyst
+Cyrus Bharucha | Senior Analyst
+Tyler Marriott | Junior Analyst
+Quinn Russel | Junior Analyst
+Mateus Lima | Junior Analyst
+Aryan Manocha | Junior Analyst
+Atitan Pathamarthan | Junior Analyst
+Nikita Panfilov | Junior Analyst
+Mitchell Vicente | Junior Analyst
+Euan Dougall | Junior Analyst
+Luke El-Ayari | Junior Analyst
+Nolan Reid | Junior Analyst
+Jack Comper | Junior Analyst
+Zach Olma | Junior Analyst
+
+
+#####################################################################
+#  ABOUT US
+#  Each Story: line is one paragraph.
+#####################################################################
+
+=== ABOUT ===
+Photo: founders.jpg
+Story: From a friendship that began in Oakville, Ontario, the Laurier Asset Management Association was founded by a group of driven BBA + Financial Mathematics and Analytics students, with a shared passion for finance, investing, and leadership. Our team brings a wide array of experience across entrepreneurial ventures, student leadership, academic excellence, and industry exposure.
+Story: From launching successful small businesses and e-commerce stores to holding executive roles in campus organizations, we've combined real-world experience with academic rigor. Our executive team has developed strengths through internships in asset management where we've conducted equity research, planned investment strategies, and built strong foundations in portfolio analysis. Together, we leverage this knowledge to create valuable learning opportunities for our members.
+Story: We're excited to bring these experiences together to build a platform that empowers students to explore asset management through hands-on learning, competitions, mentorship, and workshops.
+Mission: LAMA aims to empower students to explore the world of asset management by providing hands-on learning, engaging competitions, and mentorship from industry professionals. Our goal is to foster a collaborative student environment that bridges the gap between the classroom and real-world investing.
