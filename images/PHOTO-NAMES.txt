@@ -1,0 +1,15 @@
+Put these photos in this img folder with these exact names:
+
+lazaridis.jpg      background of the main page
+team-group.jpg     big full team photo under the main page
+founders.jpg       beside Our Story in About us
+education.jpg      What We Do card 1
+workshops.jpg      What We Do card 2
+competitions.jpg   What We Do card 3
+mentorship.jpg     What We Do card 4
+stock-pitch.jpg    High School Stock Pitch Competition event
+pitch-night.jpg    Analyst Pitch Presentation Night event
+gallery-1.jpg to gallery-6.jpg   photo wall
+
+Headshots go in the team folder (see team/PHOTO-NAMES.txt).
+Names must be all lowercase and end in .jpg. Missing photos just show a dotted placeholder.
