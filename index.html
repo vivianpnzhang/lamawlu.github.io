@@ -71,6 +71,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc2);outline-offse
 .pill{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:50;display:flex;gap:2px;padding:5px;background:rgba(6,13,28,.85);backdrop-filter:blur(14px);border:1px solid rgba(160,180,210,.16);border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:calc(100vw - 24px);overflow-x:auto;scrollbar-width:none}
 .pill a{flex:none;color:#93a2bb;text-decoration:none;font-size:14px;padding:9px 14px;border-radius:999px;display:flex;align-items:center;gap:7px;transition:color .2s,background .2s}
 .pill a::before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.5}
+.pill .s{display:none}
+@media(max-width:640px){.pill .s{display:inline}.pill a:has(.s) .l{display:none}.pill a.hm{display:none}.pill a::before{display:none}}
 .pill a:hover{color:#fff}.pill a.on{color:#fff;background:rgba(255,255,255,.08)}.pill a.on::before{background:#8fb0e3;opacity:1}
 </style>
 <div id="ld"><b><img class="lg n" src="img/logo.png" alt="LAMA"><img class="lg w" src="img/logo-white.png" alt=""></b><span class="mono" id="ldn">000%</span></div>
@@ -82,7 +84,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc2);outline-offse
     <a class="btn" href="#involved">Get involved</a>
   </div>
 </header>
-<nav class="pill" aria-label="Sections"><a href="#home" class="on">Home</a><a href="#do">What we do</a><a href="#involved">Get involved</a><a href="#team">Our team</a><a href="#gallery">Gallery</a><a href="#about">About us</a></nav>
+<nav class="pill" aria-label="Sections"><a href="#home" class="on"><span class="l">Home</span></a><a href="#do" class="hm"><span class="l">What we do</span></a><a href="#involved"><span class="l">Get involved</span><span class="s">Events</span></a><a href="#team"><span class="l">Our team</span><span class="s">Team</span></a><a href="#gallery"><span class="l">Gallery</span></a><a href="#about"><span class="l">About us</span><span class="s">About</span></a></nav>
 
 
 <style>
@@ -144,7 +146,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc2);outline-offse
 .tframe .cap{position:absolute;left:0;right:0;bottom:0;padding:clamp(20px,4vw,48px);display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;background:linear-gradient(transparent,rgba(6,13,28,.75));color:#fff}
 .tframe .cap h2{color:#fff;font-size:clamp(30px,4.4vw,56px)}
 .tframe .cap a{color:#fff;text-decoration:none;font:500 15px var(--fb);border-bottom:1px solid rgba(255,255,255,.5);padding-bottom:2px}
-.tframe @media(max-width:760px){.tframe{clip-path:inset(0 round 20px)!important}}
+@media(max-width:760px){.tframe{clip-path:inset(0 round 20px)!important}}
 </style>
 <section class="tband" aria-label="Team photo"><div class="tframe" id="tframe">
   <div class="ph"><i id="tphoto"></i></div>
@@ -357,6 +359,27 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc2);outline-offse
   </div>
 </div></section>
 
+<style>
+@media(max-width:640px){
+  .pill{bottom:12px}.pill a{font-size:13.5px;padding:9px 12px}
+  .hlogo{height:64px;margin-bottom:12px}
+  .hero{padding-bottom:96px}
+  .tframe{height:clamp(260px,78vw,440px)}
+  .tframe .cap{padding:18px}.tframe .cap h2{font-size:24px}
+  .tile{padding:16px}.tile q{font-size:16px}.tile.dark img{height:56px!important}
+  .tgroup{margin-top:30px}
+  .tgroup h3{font-size:20px;margin-bottom:12px}
+  .tgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0;padding:0 0 8px;scrollbar-width:none}
+  .tgrid::-webkit-scrollbar{display:none}
+  .tm{flex:none;width:40vw;max-width:180px;scroll-snap-align:start}
+  .tm .ini{font-size:22px}.tm b{font-size:14px}.tm small{font-size:12.5px;line-height:1.35;display:block}
+  .tgroup h3::after{content:"Swipe →";margin-left:auto;font:500 12px var(--fm);color:var(--mute);letter-spacing:0}
+  .gfield{height:440px}
+  .end .big{font-size:clamp(40px,13vw,64px)}
+  .ev .ph{aspect-ratio:16/9}
+  .plc h2{font-size:26px}
+}
+</style>
 <script>
 {
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -649,7 +672,7 @@ addEventListener('resize',onScroll);
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
 
 /* menu hover scramble */
-if(fine)$$('.pill a').forEach(a=>{const t=a.textContent;a.addEventListener('pointerenter',()=>scramble(a,t,350))});
+if(fine)$$('.pill a').forEach(a=>{const l=a.querySelector('.l'),t=l.textContent;a.addEventListener('pointerenter',()=>scramble(l,t,350))});
 
 /* loader, then load content */
 const ld=$('#ld'),ldn=$('#ldn');
