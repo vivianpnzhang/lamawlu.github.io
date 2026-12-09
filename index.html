@@ -113,6 +113,30 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc2);outline-offse
 </section>
 
 <style>
+.plc{padding:clamp(40px,6vw,80px) 0 clamp(56px,7vw,96px);overflow:hidden}
+.plc .head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:30px}
+.plc h2{font-size:clamp(26px,3.4vw,40px)}
+.plc .head p{margin:0;color:var(--mute);max-width:44ch}
+.mq{display:flex;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.mq+.mq{margin-top:14px}
+.mtr{display:flex;flex:none;gap:14px;padding-right:14px;animation:mq 60s linear infinite}
+.mq.rev .mtr{animation-direction:reverse;animation-duration:70s}
+.mq:hover .mtr{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-100%)}}
+.lgc{flex:none;width:220px;height:104px;display:grid;place-items:center;border:1px solid var(--line);border-radius:16px;background:var(--s1);transition:border-color .3s,transform .3s}
+.lgc:hover{border-color:var(--acc2);transform:translateY(-3px)}
+.lgc img{max-width:170px;max-height:58px;width:auto;height:auto;opacity:.78;transition:opacity .3s}
+.lgc:hover img{opacity:1}
+:root[data-theme=dark] .lgc img{filter:brightness(0) invert(1);opacity:.75}
+@media(max-width:640px){.lgc{width:170px;height:84px}.lgc img{max-width:130px;max-height:44px}}
+</style>
+<section class="plc" id="placements">
+  <div class="wrap head"><div><span class="mono" id="plLabel">Club placements</span><h2 class="rv" style="margin-top:10px" id="plTitle"></h2></div><p class="rv" id="plText"></p></div>
+  <div class="mq" id="mq1"></div>
+  <div class="mq rev" id="mq2"></div>
+</section>
+
+<style>
 .tband{padding:0 max(2vw,10px) clamp(48px,7vw,100px)}
 .tframe{position:relative;height:clamp(380px,82vh,860px);border-radius:28px;overflow:hidden;clip-path:inset(0 var(--ci,14%) 0 var(--ci,14%) round 28px);transition:clip-path .1s linear}
 .tframe .ph{position:absolute;inset:0}
@@ -398,6 +422,17 @@ function fill(C){
   wspans=[...$('#words').children];
   $('#sayS').textContent=get(st,'small text');
 
+
+  /* placements */
+  const pl=one('PLACEMENTS');
+  if(pl){
+    $('#plTitle').textContent=get(pl,'title');$('#plText').textContent=get(pl,'text');
+    const L=all(pl,'logo').map(x=>{const [f,...n]=x.split('|');return {f:f.trim(),n:n.join('|').trim()}});
+    const half=Math.ceil(L.length/2),rowsL=[L.slice(0,half),L.slice(half)];
+    ['#mq1','#mq2'].forEach((id,i)=>{const items=rowsL[i].length?rowsL[i]:L;const track=items.map(p=>`<div class="lgc"><img src="${esc(img('placements/'+p.f.replace(/^img\/(placements\/)?/,'')))}" alt="${esc(p.n||p.f)}" loading="lazy"></div>`).join('');
+      const reps=Math.max(2,Math.ceil(12/Math.max(1,items.length)));const t=`<div class="mtr">${track.repeat(reps)}</div>`;$(id).innerHTML=t+t.replace('class="mtr"','class="mtr" aria-hidden="true"')});
+    if(!L.length)$('#placements').remove();
+  }else $('#placements').remove();
   $('#doIntro').textContent=get(one('WHAT WE DO INTRO'),'text');
   $('#stack').innerHTML=many('WHAT WE DO').map((b,i)=>`<div class="pc"><div class="pc-in"><div class="txt"><span class="n">${String(i+1).padStart(2,'0')}</span><div><h3>${esc(get(b,'title'))}</h3><p>${esc(get(b,'text'))}</p></div></div><div class="ph"><i data-img="${esc(get(b,'photo'))}"></i></div></div></div>`).join('');
 

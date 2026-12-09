@@ -40,6 +40,33 @@ Small text: Through interactive workshops, stock pitch competitions, portfolio c
 
 
 #####################################################################
+#  CLUB PLACEMENTS  (the scrolling logo rows under the top section)
+#  Logos go in the img/placements folder.
+#  One per line:   Logo: file-name.png | Company name
+#  Logos look best as see-through PNGs in one dark colour.
+#####################################################################
+
+=== PLACEMENTS ===
+Title: Where our members have landed
+Text: LAMA members have gone on to roles at leading banks, asset managers and investment firms.
+Logo: td-securities.png | TD Securities
+Logo: bmo-capital-markets.png | BMO Capital Markets
+Logo: rbc-capital-markets.png | RBC Capital Markets
+Logo: agentis-capital.png | Agentis Capital
+Logo: brookfield.png | Brookfield
+Logo: waratah.png | Waratah
+Logo: wittington-investments.png | Wittington Investments
+Logo: fidelity-investments.png | Fidelity Investments
+Logo: mastercard-foundation.png | Mastercard Foundation Asset Management
+Logo: ciel-capital.png | CIEL Capital
+Logo: icapital.png | iCapital
+Logo: hemlock-court-holdings.png | Hemlock Court Holdings
+Logo: definity.png | Definity
+Logo: trisura.png | Trisura
+Logo: liberty-mutual.png | Liberty Mutual Insurance
+
+
+#####################################################################
 #  WHAT WE DO  (the big stacking cards)
 #####################################################################
 
